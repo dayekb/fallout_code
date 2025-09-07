@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fallout Terminal Hacking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <div class="terminal-header">
+            <div class="terminal-title">VAULT-TEC TERMINAL v2.1</div>
+            <div class="terminal-subtitle">SECURE ACCESS PROTOCOL</div>
+        </div>
+        
+        <div class="terminal-screen">
+            <div class="terminal-content">
+                <div class="system-info">
+                    <div class="info-line">> VAULT-TEC SECURITY PROTOCOL v2.1</div>
+                    <div class="info-line">> ATTEMPTS REMAINING: <span id="attempts">4</span></div>
+                    <div class="info-line">> DIFFICULTY: <span id="difficulty">NOVICE</span></div>
+                    <div class="info-line" id="statusLine">> READY FOR INPUT</div>
+                    <div class="info-line">> RADIATION LEVELS: NOMINAL | POWER: STABLE</div>
+                    <div class="info-line">================================</div>
+                </div>
+                
+                <div class="hacking-area" id="hackingArea">
+                    <!-- Сгенерированный контент будет здесь -->
+                </div>
+                
+                <div class="terminal-footer">
+                    <div class="info-line">================================</div>
+                    <div class="info-line">> SELECT PASSWORD TO CONTINUE</div>
+                    <div class="info-line">> CLICK BRACKETS FOR BONUSES</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-controls">
+            <button id="newGameBtn" class="terminal-btn">NEW GAME</button>
+            <button id="difficultyBtn" class="terminal-btn">DIFFICULTY</button>
+            <div class="difficulty-selector" id="difficultySelector" style="display: none;">
+                <button class="diff-btn" data-diff="novice">NOVICE</button>
+                <button class="diff-btn" data-diff="advanced">ADVANCED</button>
+                <button class="diff-btn" data-diff="expert">EXPERT</button>
+                <button class="diff-btn" data-diff="master">MASTER</button>
+            </div>
+        </div>
+        
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
